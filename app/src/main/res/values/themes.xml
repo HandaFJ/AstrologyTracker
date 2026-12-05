@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- スプラッシュスクリーン用テーマ -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- 背景色（メイン画面上部の夜空色と合わせる） -->
+        <item name="windowSplashScreenBackground">#070B19</item>
+        <!-- 中央に表示する画像 (res/drawable/photo.png) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash</item>
+        <!-- スプラッシュ終了後に切り替える通常テーマ -->
+        <item name="postSplashScreenTheme">@style/Theme.UranaiApp</item>
+    </style>
+
+    <!-- 通常時のベーステーマ -->
+    <style name="Theme.UranaiApp" parent="android:Theme.Material.NoActionBar" />
+</resources>

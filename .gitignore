@@ -1,0 +1,51 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# .tflite モデルファイルを一括で除外
+*.tflite
+
+# Local configuration file (SDK path, API keys, etc.)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+.kotlin/
+.navigation/
+captures/
+*.hprof
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Keystore files (署名鍵の誤コミット防止)
+*.jks
+*.keystore
+
+# Google Services / Firebase (使用している場合)
+# google-services.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
