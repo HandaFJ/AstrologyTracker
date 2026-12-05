@@ -1,5 +1,9 @@
 # Astrology Tracker（占星運勢・推移生成トラッカー）
 
+| <img width="1280" height="2856" alt="app_top" src="https://github.com/user-attachments/assets/b6d81d0d-f0eb-4f9b-b23c-423f16d366df" /> | <img width="1280" height="2856" alt="app_main" src="https://github.com/user-attachments/assets/b373af5f-d41b-4913-831e-b961370d5a16" /> |
+| :--- | :--- |
+| トップ画面 | メイン画面 |
+
 Android（Kotlin / Jetpack Compose）で作成した、日々の星占いテキストを感情分析で数値化し、SQLiteに記録して折れ線グラフで可視化するプロトタイプアプリです。
 
 ## 特徴
